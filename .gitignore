@@ -1,0 +1,6 @@
+# Ignorar arquivos de configuração do ambiente virtual
+venv/
+.env
+# Ignorar arquivos de sessão do Instaloader
+session-*.txt
+*session
